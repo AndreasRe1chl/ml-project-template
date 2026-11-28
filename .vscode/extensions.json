@@ -1,0 +1,15 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "charliermarsh.ruff",
+    "ms-toolsai.jupyter",
+    "ms-toolsai.datawrangler",
+    "github.vscode-github-actions",
+    "github.vscode-pull-request-github",
+    "davidanson.vscode-markdownlint",
+    "ms-vscode-remote.remote-wsl",
+    "tamasfe.even-better-toml",
+    "redhat.vscode-yaml"
+  ]
+}
